@@ -38,7 +38,7 @@ resource "helm_release" "karpenter" {
 # 2. Core cluster bootstrap addons (workload charts and NodePools live in GitOps)
 module "eks_blueprints_addons" {
   source  = "aws-ia/eks-blueprints-addons/aws"
-  version = "~> 1.19"
+  version = "~> 1.19.0"
 
   cluster_name      = var.cluster_name
   cluster_endpoint  = var.cluster_endpoint
