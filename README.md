@@ -198,7 +198,7 @@ Avoids chicken-and-egg plan errors, decouples upgrade cycles, and ensures clean 
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Maintained by <a href="https://nzhukov-ops.github.io">Nick Zhukov</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: cloud.</b></p>
+<p><b>Maintained by <a href="https://nzhukov-ops.github.io">Nick Zhukov</a> (<a href="https://github.com/nzhukov-ops">nzhukov-ops</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: cloud.</b></p>
 
 <p><sub>#Terraform &nbsp;·&nbsp; #AWS &nbsp;·&nbsp; #EKS &nbsp;·&nbsp; #IaC &nbsp;·&nbsp; #OIDC &nbsp;·&nbsp; #DriftDetection</sub></p>
 

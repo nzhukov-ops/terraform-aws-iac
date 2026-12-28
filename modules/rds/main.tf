@@ -43,11 +43,11 @@ module "db" {
   vpc_security_group_ids = [aws_security_group.this.id]
   publicly_accessible    = false
 
-  multi_az                  = var.multi_az
-  deletion_protection       = var.deletion_protection
-  skip_final_snapshot       = var.skip_final_snapshot
-  final_snapshot_identifier = local.final_snapshot_identifier
-  backup_retention_period   = var.backup_retention_period
+  multi_az                         = var.multi_az
+  deletion_protection              = var.deletion_protection
+  skip_final_snapshot              = var.skip_final_snapshot
+  final_snapshot_identifier_prefix = local.final_snapshot_identifier_prefix
+  backup_retention_period          = var.backup_retention_period
 
   performance_insights_enabled = true
   monitoring_interval          = 60

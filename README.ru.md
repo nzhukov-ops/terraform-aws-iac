@@ -198,7 +198,7 @@ terraform-aws-iac/
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Автор и архитектор: <a href="https://nzhukov-ops.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: cloud.</b></p>
+<p><b>Автор и архитектор: <a href="https://nzhukov-ops.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/nzhukov-ops">nzhukov-ops</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: cloud.</b></p>
 
 <p><sub>#Terraform &nbsp;·&nbsp; #AWS &nbsp;·&nbsp; #EKS &nbsp;·&nbsp; #IaC &nbsp;·&nbsp; #OIDC &nbsp;·&nbsp; #DriftDetection</sub></p>
 

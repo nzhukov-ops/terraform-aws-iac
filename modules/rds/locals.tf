@@ -1,3 +1,3 @@
 locals {
-  final_snapshot_identifier = var.skip_final_snapshot ? null : "${var.identifier}-final"
+  final_snapshot_identifier_prefix = "final"
 }
