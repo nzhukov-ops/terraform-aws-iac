@@ -1,0 +1,58 @@
+name: Terraform CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  TF_VERSION: "1.10.5"
+
+jobs:
+  lint-and-validate:
+    name: Format, TFLint & Validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: ${{ env.TF_VERSION }}
+
+      - name: Terraform Format Check
+        run: terraform fmt -check -recursive
+
+      - name: Setup TFLint
+        uses: terraform-linters/setup-tflint@v4
+
+      - name: Run TFLint
+        run: |
+          tflint --init
+          tflint --recursive
+
+      - name: Terraform Validate (All Modules & Layers)
+        run: |
+          set -euo pipefail
+          for dir in \
+            modules/network \
+            modules/eks \
+            modules/rds \
+            modules/k8s-addons \
+            environments/dev/00-bootstrap \
+            environments/dev/10-network \
+            environments/dev/20-eks \
+            environments/dev/30-rds \
+            environments/dev/40-k8s-addons \
+            environments/prod/00-bootstrap \
+            environments/prod/10-network \
+            environments/prod/20-eks \
+            environments/prod/30-rds \
+            environments/prod/40-k8s-addons; do
+            echo "::group::Validate $dir"
+            (cd "$dir" && terraform init -backend=false -input=false >/dev/null && terraform validate)
+            echo "::endgroup::"
+          done

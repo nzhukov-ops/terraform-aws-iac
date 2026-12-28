@@ -22,6 +22,12 @@
 [![Auth](https://img.shields.io/badge/STATIC%20KEYS-0%20(100%25%20OIDC)-2563EB?style=for-the-badge&logo=githubactions&logoColor=white)](#security)
 
 <p>
+  <a href="https://github.com/devops-uz-support/terraform-aws-iac/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/terraform-aws-iac/actions/workflows/ci.yml/badge.svg" alt="Terraform CI" /></a>
+  &nbsp;·&nbsp;
+  <img src="https://img.shields.io/badge/CHECKS-FMT%20%7C%20TFLINT%20%7C%20VALIDATE-10B981?style=flat-square" alt="Checks: fmt, tflint, validate" />
+</p>
+
+<p>
   <a href="#overview">💎 <b>Overview</b></a> &nbsp;·&nbsp;
   <a href="#features">✨ <b>Features</b></a> &nbsp;·&nbsp;
   <a href="#how-it-works">⚡ <b>How It Works</b></a> &nbsp;·&nbsp;
@@ -192,7 +198,7 @@ Avoids chicken-and-egg plan errors, decouples upgrade cycles, and ensures clean 
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Part of the <a href="https://github.com/devops-uz-support">DevOps Portfolio</a> — Topic: cloud.</b></p>
+<p><b>Maintained by <a href="https://devops-uz-support.github.io">Nick Zhukov</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: cloud.</b></p>
 
 <p><sub>#Terraform &nbsp;·&nbsp; #AWS &nbsp;·&nbsp; #EKS &nbsp;·&nbsp; #IaC &nbsp;·&nbsp; #OIDC &nbsp;·&nbsp; #DriftDetection</sub></p>
 
