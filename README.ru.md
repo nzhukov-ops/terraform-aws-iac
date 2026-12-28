@@ -3,7 +3,7 @@
 </div>
 
 <div align="left">
-  ⬅️ Назад к <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#track-a"><b>DevOps-портфолио</b></a> &nbsp;·&nbsp; <b>Тег:</b> cloud &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/aws-eks-platform/blob/main/README.ru.md"><b>aws-eks-platform</b></a> &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/cloudflare-zero-trust-edge/blob/main/README.ru.md"><b>cloudflare-zero-trust-edge</b></a>
+  ⬅️ Назад к <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#track-a"><b>DevOps-портфолио</b></a> &nbsp;·&nbsp; <b>Тег:</b> cloud &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/aws-eks-platform/blob/main/README.ru.md"><b>aws-eks-platform</b></a> &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/cloudflare-zero-trust-edge/blob/main/README.ru.md"><b>cloudflare-zero-trust-edge</b></a>
 </div>
 
 <div align="center">
@@ -22,7 +22,7 @@
 [![Auth](https://img.shields.io/badge/КЛЮЧИ-0%20(100%25%20OIDC)-2563EB?style=for-the-badge&logo=githubactions&logoColor=white)](#security)
 
 <p>
-  <a href="https://github.com/devops-uz-support/terraform-aws-iac/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/terraform-aws-iac/actions/workflows/ci.yml/badge.svg" alt="Terraform CI" /></a>
+  <a href="https://github.com/nzhukov-ops/terraform-aws-iac/actions/workflows/ci.yml"><img src="https://github.com/nzhukov-ops/terraform-aws-iac/actions/workflows/ci.yml/badge.svg" alt="Terraform CI" /></a>
   &nbsp;·&nbsp;
   <img src="https://img.shields.io/badge/CHECKS-FMT%20%7C%20TFLINT%20%7C%20VALIDATE-10B981?style=flat-square" alt="Проверки: fmt, tflint, validate" />
 </p>
@@ -40,7 +40,7 @@
 <p>
   <a href="#deploy"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20БЫСТРЫЙ%20СТАРТ-0066FF?style=for-the-badge" alt="Быстрый старт" /></a>
   <a href=".github/workflows/terraform-drift.yml"><img src="https://img.shields.io/badge/КОНТРОЛЬ%20ДРИФТА%20CI-181717?style=for-the-badge&logo=githubactions&logoColor=white" alt="Контроль дрифта CI" /></a>
-  <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ВСЕ%20РЕПО-10B981?style=for-the-badge" alt="Все репо" /></a>
+  <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ВСЕ%20РЕПО-10B981?style=for-the-badge" alt="Все репо" /></a>
 </p>
 
 </div>
@@ -59,7 +59,7 @@
 | **Доступ из CI** | **0 статичных ключей** — 100% короткоживущие роли GitHub OIDC |
 | **Скрытый дрифт** | **Будний cron 03:00 UTC** с безопасными алертами в Slack/Telegram |
 
-> ☁️ Тег: **cloud** — стыкуется напрямую с **[aws-eks-platform →](https://github.com/devops-uz-support/aws-eks-platform/blob/main/README.ru.md)**.
+> ☁️ Тег: **cloud** — стыкуется напрямую с **[aws-eks-platform →](https://github.com/nzhukov-ops/aws-eks-platform/blob/main/README.ru.md)**.
 
 ---
 
@@ -190,15 +190,15 @@ terraform-aws-iac/
 <div align="center">
 
 <p>
-  <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#track-a">🏠 <b>Назад к портфолио</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/aws-eks-platform/blob/main/README.ru.md"><b>aws-eks-platform</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/cloudflare-zero-trust-edge/blob/main/README.ru.md"><b>cloudflare-zero-trust-edge</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#track-a">🏠 <b>Назад к портфолио</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/aws-eks-platform/blob/main/README.ru.md"><b>aws-eks-platform</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/cloudflare-zero-trust-edge/blob/main/README.ru.md"><b>cloudflare-zero-trust-edge</b></a> &nbsp;·&nbsp;
   <a href="#deploy">запуск</a> &nbsp;·&nbsp;
   <a href="#security">безопасность</a> &nbsp;·&nbsp;
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Автор и архитектор: <a href="https://devops-uz-support.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: cloud.</b></p>
+<p><b>Автор и архитектор: <a href="https://nzhukov-ops.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: cloud.</b></p>
 
 <p><sub>#Terraform &nbsp;·&nbsp; #AWS &nbsp;·&nbsp; #EKS &nbsp;·&nbsp; #IaC &nbsp;·&nbsp; #OIDC &nbsp;·&nbsp; #DriftDetection</sub></p>
 
